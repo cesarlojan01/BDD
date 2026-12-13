@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Competencias Deportivas</title>
+</head>
+<body>
+    <h1>Lista de Torneos</h1>
+    <ul>
+        {% for torneo in torneos %}
+            <li>{{ torneo }}</li>
+        {% empty %}
+            <li>No hay registros todavía.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
